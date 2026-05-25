@@ -58,6 +58,7 @@ public class StepDefinition2 extends BaseClass2{
 	@Given("user enters the username as {string}")
 	public void user_enters_the_username_as(String userName) {
 	    obj.enterUsername(userName);
+	    System.out.println("Hello");
 	}
 	
 	@Given("user enters the password as {string}")
