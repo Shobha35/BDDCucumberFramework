@@ -4,8 +4,8 @@ Feature: Logout from application
 
   Background: User is logged into the application
     Given User opens the browser URL
-    And user enters the username as "mngr658417"
-    And user enters the password as "nutUqeh"
+    And user enters the username as "mngr661979"
+    And user enters the password as "duzarYp"
     When user clicks on login button
 
   
